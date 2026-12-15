@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets — never commit API keys
+.env
+.env.*
+!.env.example
+
+# Local index (rebuilds on first run)
+faiss_index/
+
+.DS_Store

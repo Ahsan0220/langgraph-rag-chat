@@ -1,0 +1,9 @@
+Retrieval-Augmented Generation (RAG) is an AI technique that combines document retrieval with Large Language Models (LLMs) to generate accurate and context-aware responses. 
+In this project, documents such as PDFs, text files, or other knowledge sources are first loaded and divided into smaller meaningful sections called chunks.
+ These chunks are then converted into numerical representations called embeddings using an embedding model. 
+ The embeddings are stored in a vector database such as FAISS, Chroma, or Supabase Vector, which allows the system to perform semantic similarity searches. 
+ When a user asks a question, the question is also converted into an embedding and compared with the stored document embeddings. 
+ The system retrieves the most relevant chunks and passes them along with the user's question to the LLM. 
+ The LLM then uses this retrieved context to generate a relevant and informative answer. 
+ The main goal of this project is to build a question-answering system that can understand and retrieve information from custom documents instead of relying only on the LLM's pretrained knowledge. 
+ The project can be extended with a FastAPI backend and Streamlit frontend to create a complete AI-powered document question-answering application.
